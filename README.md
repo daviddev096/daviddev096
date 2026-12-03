@@ -1,6 +1,6 @@
 # David Alves
 
-🎓 **Engenheiro de Software | Backend | Java | Spring Framework | PostgreSQL/MySQL | JUnit & Testes | Docker | CI/CD | RabbitMQ**
+🎓 **Engenheiro de Software | Backend | Java | Spring Framework | PostgreSQL/MySQL | JUnit & Testes | Docker | CI/CD | RabbitMQ  | Python | IA**
 
 ---
 
