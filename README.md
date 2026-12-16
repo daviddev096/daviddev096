@@ -1,22 +1,28 @@
 # David Alves
 
-🎓 **Engenheiro de Software | Backend | Java | Spring Boot | PostgreSQL | RabbitMQ | JUnit | Docker | CI/CD | LangChain | IA | LangGraph | LangSmith | Python**
+🎓 **Estudante de Engenharia de Software | Backend Java | Spring Boot | PostgreSQL | Docker**
 
----
-
-👋 **Olá! Sou David Alves**  
-🚀 **Bem-vindo ao meu perfil no GitHub!**
+📌 **Em busca de estágio em desenvolvimento backend (Java / Spring Boot).**
 
 ---
 
 ## 📌 Sobre mim
 
-- 🎓 Graduando em **Engenharia de Software**.
-- ☕ **Java & Spring Boot** como stack principal no desenvolvimento backend de aplicações escaláveis, APIs RESTful e arquitetura de software.
-- 🅰️ **Angular** na construção de interfaces web modernas e reativas integradas ao ecossistema Java.
-- 🤖 Nas horas vagas, aprofundo meus estudos no ecossistema de **Inteligência Artificial (Python, FastAPI e LLMs)**.
-- 🛠️ Experiência prática com boas práticas (**SOLID, Clean Code**), bancos de dados relacionais (**PostgreSQL, MySQL**), containerização com **Docker**, versionamento com **Git/GitHub** e testes com **Postman**.
-- 👨‍🏫 **Professor Voluntário** de Informática Básica no projeto *Estação Tech (Governo do Estado do Maranhão)*, promovendo inclusão digital e desenvolvendo habilidades de liderança e comunicação.
+- 🎓 Graduando em **Engenharia de Software** (Estácio, 2026–2029).
+- ☕ Foco em backend com **Java e Spring Boot**: APIs REST, bancos relacionais (**PostgreSQL, MySQL**) e **Docker**.
+- 🧱 Conhecimento em **POO, SOLID e Clean Code**.
+- 🅰️ Estudando **Angular** para integrar interfaces às minhas APIs.
+- 🤖 Em paralelo, estudo IA com **Python, FastAPI e LLMs** (projeto ChatPDF com RAG).
+- 👨‍🏫 **Professor voluntário** de Informática Básica no projeto *Estação Tech (Governo do Estado do Maranhão)*.
+
+---
+
+## 🚀 Projetos
+
+- **[DTech OS](link-do-repositorio)**: API REST de ordens de serviço para assistência técnica
+  (Spring Boot, JWT, PostgreSQL, Flyway, Docker). *Em desenvolvimento.*
+- **[ChatPDF](https://github.com/daviddev096/ChatPDF-Projeto-academico)**: assistente de documentos com RAG
+  (Python, FastAPI, LangChain, PostgreSQL + pgvector).
 
 ---
 
@@ -47,7 +53,7 @@
 ## 📚 Experiência Extracurricular
 
 ### 👨‍🏫 Professor Voluntário de Informática Básica
-**Estação Tech — Governo do Estado do Maranhão**  
+**Estação Tech — Governo do Estado do Maranhão**
 📅 *01/2026 — Atualmente*
 
 Atuo promovendo a inclusão digital em comunidades locais através do ensino prático de informática básica, segurança digital e uso produtivo de tecnologias no cotidiano.
@@ -59,7 +65,7 @@ Atuo promovendo a inclusão digital em comunidades locais através do ensino pr�
 
 ## 🎓 Formação Acadêmica
 
-- **Engenharia de Software** — Universidade Estácio de Sá (EAD)  
+- **Engenharia de Software** — Universidade Estácio de Sá (EAD)
   📅 *2026 – 2029 (Previsão)*
 
 ---
