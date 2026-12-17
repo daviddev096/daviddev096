@@ -2,8 +2,6 @@
 
 🎓 **Estudante de Engenharia de Software | Backend Java | Spring Boot | PostgreSQL | Docker**
 
-📌 **Em busca de estágio em desenvolvimento backend (Java / Spring Boot).**
-
 ---
 
 ## 📌 Sobre mim
